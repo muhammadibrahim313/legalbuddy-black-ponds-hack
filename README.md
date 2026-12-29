@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/cover.jpg" alt="A magnifying glass on the word Liability in a contract" width="100%"></p>
+
 # LegalBuddy
 
 **AI-Powered Legal Document Analysis Platform**
